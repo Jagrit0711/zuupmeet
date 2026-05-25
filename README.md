@@ -137,7 +137,6 @@ VITE_SUPABASE_ANON_KEY=your_anon_key
 # API Configuration (if needed)
 VITE_API_URL=http://localhost:5173
 ```
-
 ## Contributing
 
 1. Fork the repository
